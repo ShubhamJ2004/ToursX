@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mewar Tours - Explore the Heart of Rajasthan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-top-left-radius: 1rem;
+            border-top-right-radius: 1rem;
+        }
+
+        /* Custom style for the budget slider thumb */
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            background: #a855f7;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 2px solid white;
+        }
+        :root {
+            --primary-color: #991b1b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            background-color: #fefcfb;
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Hero Section Styling and Animation */
+        .hero-bg {
+            /* Using a beautiful placeholder image that fits the royal theme */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.348), rgba(0, 0, 0, 0.367)), url('https://images.moneycontrol.com/static-mcnews/2025/09/20250901113436_5.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        /* Hero Text Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes subtlePulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+        @keyframes heroTextReveal {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 1s ease-out backwards;
+        }
+        .animate-subtlePulse {
+            animation: subtlePulse 4s infinite cubic-bezier(0.4, 0, 0.6, 1);
+        }
+        .animate-heroTextReveal {
+            animation: heroTextReveal 1.2s ease-out backwards;
+        }
+        .animate-delay-300 {
+            animation-delay: 0.3s;
+        }
+        .animate-delay-600 {
+            animation-delay: 0.6s;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #ffffff;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+</style>
+<body class="antialiased">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-4xl font-extrabold text-red-800 transition-colors duration-200 hover:text-red-600">Mewar Tours</a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8 items-center font-medium">
+                    <a href="#packages" class="text-gray-600 hover:text-red-700 transition-all duration-300 transform hover:scale-110 hover:shadow-md rounded-lg p-2">Packages</a>
+                    <a href="#about" class="text-gray-600 hover:text-red-700 transition-all duration-300 transform hover:scale-110 hover:shadow-md rounded-lg p-2">About Us</a>
+                    <a href="#contact" class="text-gray-600 hover:text-red-700 transition-all duration-300 transform hover:scale-110 hover:shadow-md rounded-lg p-2">Contact Us</a>
+                    <a href="#" class="bg-red-800 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-red-900 transition-all duration-300 transform hover:scale-105">Login/Sign Up</a>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button class="md:hidden text-gray-600 hover:text-red-700 focus:outline-none">
+                <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white py-48 text-center relative overflow-hidden">
+            <div class="relative z-20 container mx-auto px-6">
+                <h1 class="text-5xl md:text-8xl font-extrabold mb-4 animate-heroTextReveal">
+                    Discover the Royal Heart of Rajasthan
+                </h1>
+                <p class="text-lg md:text-2xl mb-8 max-w-4xl mx-auto font-light animate-heroTextReveal animate-delay-300">
+                    Explore majestic forts, serene lakes, and vibrant culture. Your journey starts here.
+                </p>
+                <a href="#bookingForm" class="bg-red-800 text-white font-bold py-4 px-12 rounded-full shadow-lg hover:bg-red-900 transition-all duration-300 transform hover:scale-105 animate-subtlePulse animate-heroTextReveal animate-delay-600">
+                    Book Your Trip
+                </a>
+            </div>
+        </section>
+    </main>
+
+        <!-- Tour Packages Section -->
+        <section id="packages" class="container mx-auto px-6 py-12">
+            <h2 class="text-4xl text-center font-bold mb-10">Our Exclusive Packages</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="cardContainer">
+                <!-- Udaipur Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://www.andbeyond.com/wp-content/uploads/sites/5/udaipur.jpg" alt="A serene lake with a palace in Udaipur, Rajasthan" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Udaipur</h3>
+                        <p class="card-text text-gray-600 mb-4">Known as the City of Lakes and Palaces, Udaipur is a romantic destination with its grand history and stunning views.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.56,000</p>
+                        <button data-package="city-exploration" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+                <!-- Kumbhalgarh Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://scontent.fjai1-2.fna.fbcdn.net/v/t39.30808-6/539287533_1190835906425306_1618932324914281251_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HUjbMppV-JQQ7kNvwF_Gtdd&_nc_oc=AdkeAa1qUWJ4wzpfYgwG_0MllF7Fx2ZoKpCqDdDNgRPh1An7SaCPOugr2G7GeDCNMtRHLhVJyO_rgOUncHd6chWj&_nc_zt=23&_nc_ht=scontent.fjai1-2.fna&_nc_gid=63K_yxW94tLNwXycRheTPg&oh=00_AfbtosEJZRIbw3XBZeqta7upv5hvumVYLvtGSfGfl0qciQ&oe=68D8046A" alt="The massive, ancient Kumbhalgarh Fort in Rajasthan" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Kumbhalgarh</h3>
+                        <p class="card-text text-gray-600 mb-4">Home to one of the longest continuous walls in the world, this majestic fort is a symbol of Mewar's strength.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.26,000</p>
+                        <button data-package="adventure" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+                <!-- Ranakpur Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://d3sftlgbtusmnv.cloudfront.net/blog/wp-content/uploads/2024/09/Ranakpur-temple-cps-840x425.jpg" alt="Intricately carved marble pillars inside Ranakpur Jain Temple" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Ranakpur</h3>
+                        <p class="card-text text-gray-600 mb-4">A pilgrimage site famous for its breathtakingly beautiful and intricately carved Jain Temple made of marble.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.15,000</p>
+                        <button data-package="custom" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+                <!-- Jawai Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://www.thournatureresorts.com/blog/wp-content/uploads/2022/10/jawai_bandh_rajasthan-1024x843.jpg" alt="A leopard resting on the rocky outcrops of Jawai, Rajasthan" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Jawai</h3>
+                        <p class="card-text text-gray-600 mb-4">An exclusive safari destination to witness leopards in their natural habitat, nestled in the Aravalli hills.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.96,560</p>
+                        <button data-package="adventure" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+                <!-- Chittorgarh Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://www.holidify.com/images/bgImages/CHITTORGARH.jpg" alt="The historical fort of Chittorgarh, a symbol of Rajput pride" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Chittorgarh</h3>
+                        <p class="card-text text-gray-600 mb-4">A land of valor and sacrifice, the Chittorgarh Fort tells epic tales of courage with its magnificent structures.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.47,000</p>
+                        <button data-package="city-exploration" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+                <!-- Mount Abu Card -->
+                <div class="card bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://experiencemyindia.com/wp-content/uploads/2024/09/mount-abu-Blog.jpg" alt="The serene Nakki Lake in Mount Abu, surrounded by hills" class="card-image">
+                    <div class="p-6">
+                        <h3 class="card-title text-2xl font-semibold mb-2 text-gray-800">Mount Abu</h3>
+                        <p class="card-text text-gray-600 mb-4">Rajasthan's only hill station, offering a cool climate, beautiful lakes, and a spiritual retreat amidst nature.</p>
+                        <p class="price text-xl font-bold text-red-600 mb-4">Rs.86,000</p>
+                        <button data-package="all-inclusive" class="card-link w-full bg-red-600 text-white font-bold py-3 rounded-full hover:bg-red-700 transition-colors duration-200">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience the Beauty Section -->
+        <section class="container mx-auto px-6 py-12">
+            <h2 class="text-4xl text-center font-bold mb-10">Experience the Beauty</h2>
+
+            <!-- Row 1 -->
+            <div class="flex flex-col lg:flex-row items-center mb-12">
+                <div class="lg:w-1/2">
+                    <img src="https://www.andbeyond.com/wp-content/uploads/sites/5/udaipur.jpg" 
+                         alt="Udaipur palace and lake" 
+                         class="w-full h-auto rounded-3xl shadow-xl transform hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="lg:w-1/2 lg:pl-12 mt-6 lg:mt-0 text-center lg:text-left">
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">The Grand Palaces of Udaipur</h3>
+                    <p class="text-lg text-gray-600 max-w-lg">Discover the grandeur of royal palaces and the tranquility of serene lakes in the beautiful city of Udaipur.</p>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="flex flex-col lg:flex-row-reverse items-center mb-12">
+                <div class="lg:w-1/2">
+                    <img src="img.jpg" 
+                         alt="Kumbhalgarh Fort" 
+                         class="w-full h-auto rounded-3xl shadow-xl transform hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="lg:w-1/2 lg:pr-12 mt-6 lg:mt-0 text-center lg:text-left">
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">The Great Wall of Kumbhalgarh</h3>
+                    <p class="text-lg text-gray-600 max-w-lg">Walk along the massive fortifications of Kumbhalgarh, a testament to the might and valor of the Mewar rulers.</p>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="flex flex-col lg:flex-row items-center mb-12">
+                <div class="lg:w-1/2">
+                    <img src="https://d3sftlgbtusmnv.cloudfront.net/blog/wp-content/uploads/2024/09/Ranakpur-temple-cps-840x425.jpg" 
+                         alt="Ranakpur Temple" 
+                         class="w-full h-auto rounded-3xl shadow-xl transform hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="lg:w-1/2 lg:pl-12 mt-6 lg:mt-0 text-center lg:text-left">
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">The Marble Marvel of Ranakpur</h3>
+                    <p class="text-lg text-gray-600 max-w-lg">Find spiritual peace and architectural brilliance in the intricately carved Jain temples of Ranakpur.</p>
+                </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="flex flex-col lg:flex-row-reverse items-center">
+                <div class="lg:w-1/2">
+                    <img src="https://destinio.in/cdn/shop/articles/Destinio.Blog.Jawai-wildlife-leopard-rajasthan_c6884b58-02c5-493a-b8f3-6917c9ced7cd.jpg?v=1737751533&width=1000" 
+                         alt="Jawai Leopard Safari" 
+                         class="w-full h-auto rounded-3xl shadow-xl transform hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="lg:w-1/2 lg:pr-12 mt-6 lg:mt-0 text-center lg:text-left">
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Leopard Safari at Jawai</h3>
+                    <p class="text-lg text-gray-600 max-w-lg">Witness majestic leopards in their natural rocky habitat while enjoying the untouched wilderness of Jawai.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Booking Form Section -->
+        <section id="bookingForm" class="bg-gray-100 py-12">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl text-center font-bold mb-4">Book Your Trip</h2>
+                <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">Fill out the form below to book your next adventure with Mewar Tours.</p>
+
+                <form id="bookingFormElement" class="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-xl space-y-6">
+                    <!-- Personal Information Section -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-700 mb-4 pb-2 border-b border-gray-200">Personal Information</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="fullName" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                <input type="text" id="fullName" name="fullName" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="country" class="block text-sm font-medium text-gray-700 mb-1">Country of Residence</label>
+                                <input type="text" id="country" name="country" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Package Selection Section -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-700 mb-4 pb-2 border-b border-gray-200">Package Selection</h3>
+                        <div>
+                            <label for="packageType" class="block text-sm font-medium text-gray-700 mb-1">Choose a Package</label>
+                            <select id="packageType" name="packageType" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200">
+                                <option value="none">-- Select a package --</option>
+                                <option value="all-inclusive">All-Inclusive Resort (Mount Abu)</option>
+                                <option value="adventure">Adventure Package (Kumbhalgarh & Jawai)</option>
+                                <option value="city-exploration">City Exploration (Udaipur & Chittorgarh)</option>
+                                <option value="custom">Custom Trip (Ranakpur)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Flight Details Section -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-700 mb-4 pb-2 border-b border-gray-200">Flight Details</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="fromCity" class="block text-sm font-medium text-gray-700 mb-1">From</label>
+                                <input type="text" id="fromCity" name="fromCity" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="toCity" class="block text-sm font-medium text-gray-700 mb-1">To</label>
+                                <input type="text" id="toCity" name="toCity" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="departureDate" class="block text-sm font-medium text-gray-700 mb-1">Departure Date</label>
+                                <input type="date" id="departureDate" name="departureDate" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                            <div>
+                                <label for="returnDate" class="block text-sm font-medium text-gray-700 mb-1">Return Date</label>
+                                <input type="date" id="returnDate" name="returnDate" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200">
+                            </div>
+                            <div>
+                                <label for="passengers" class="block text-sm font-medium text-gray-700 mb-1">Number of Passengers</label>
+                                <input type="number" id="passengers" name="passengers" min="1" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition duration-200" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 px-4 rounded-xl bg-red-600 text-white text-lg font-semibold hover:bg-red-700 focus:ring-4 focus:ring-red-300 transition duration-300">
+                        Submit Booking
+                    </button>
+                </form>
+
+                <!-- Message Box for Feedback -->
+                <div id="messageBox" class="mt-8 p-6 rounded-xl text-center hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-red-800 text-gray-300 py-10" id="contact">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-white">Mewar Tours</h4>
+                <p class="text-sm">We are committed to providing the best travel experiences in the heart of Rajasthan.</p>
+                <p class="text-sm mt-4">&copy; 2025 Mewar Tours. All rights reserved.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-white">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#packages" class="hover:text-red-400 transition-colors duration-200">Packages</a></li>
+                    <li><a href="#about" class="hover:text-red-400 transition-colors duration-200">About Us</a></li>
+                    <li><a href="#contact" class="hover:text-red-400 transition-colors duration-200">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors duration-200">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-white">Follow Us</h4>
+                <div class="flex justify-center md:justify-start space-x-4 text-2xl">
+                    <a href="#" class="hover:text-red-400 transition-colors duration-200"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-red-400 transition-colors duration-200"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-red-400 transition-colors duration-200"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="text-sm mt-4">connect@mewartours.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const bookingForm = document.getElementById('bookingFormElement');
+        const messageBox = document.getElementById('messageBox');
+        const packageButtons = document.querySelectorAll('.card-link');
+        const packageSelect = document.getElementById('packageType');
+        
+        // Add event listeners to each "Book Now" button
+        packageButtons.forEach(button => {
+            button.addEventListener('click', (event) => {
+                event.preventDefault();
+                const packageName = event.target.dataset.package;
+                
+                // Set the correct option in the dropdown
+                packageSelect.value = packageName;
+
+                // Scroll the user to the form section
+                document.getElementById('bookingForm').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Handle form submission
+        bookingForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const formData = new FormData(bookingForm);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+            
+            console.log('Booking Data:', data);
+            
+            // Display success message
+            messageBox.classList.remove('hidden');
+            messageBox.classList.add('bg-green-100', 'text-green-700');
+            messageBox.innerHTML = `
+                <h3 class="font-semibold text-lg mb-2">Booking Submitted!</h3>
+                <p>Thank you, ${data.fullName}! We have received your booking request for the **${packageSelect.options[packageSelect.selectedIndex].text}** package.</p>
+            `;
+
+            bookingForm.reset();
+        });
+    </script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
